@@ -1,32 +1,25 @@
-# React + TypeScript + Vite
+# HabitFlow AI (`habbittracker`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Modern habit tracking web application built with React, TypeScript, Tailwind CSS, Redux Toolkit, and Firebase.
 
-Currently, two official plugins are available:
+**Live Demo:** [habbittracker-pi.vercel.app](https://habbittracker-pi.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide React
+- **State & Data:** Redux Toolkit, TanStack React Query, React Hook Form, Zod, Day.js
+- **Charts:** Recharts
+- **Backend / Rules:** Firebase (includes `firestore.rules` and `storage.rules`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Setup
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+git clone https://github.com/lets-make-ashwani/habbittracker.git
+cd habbittracker
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## License
+
+No license file is currently included in this repository. All rights reserved by the author unless otherwise specified.
